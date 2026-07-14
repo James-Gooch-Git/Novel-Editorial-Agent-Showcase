@@ -81,4 +81,4 @@ publisher-report.md        <-- final submission-readiness verdict
 
 This is a portfolio showcase. The full source code is private as this project has commercial potential.
 
-**Interested in the codebase or a walkthrough?** Reach out via [GitHub](https://github.com/James-Gooch-Git) or [email](mailto:gewainwright@gmail.com).
+**Interested in the codebase or a walkthrough?** Reach out via [GitHub](https://github.com/James-Gooch-Git) or [email](mailto:jamesworkgooch@gmail.com).
